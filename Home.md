@@ -11,7 +11,7 @@ The goal of this project is to create a helper application that can run in the b
 Currently, this helper runs as a system tray application that has an HTTP server running on port 2083 (this should be made configurable before we leave the proof of concept stage). There is also a Windows service that can run as System user when the machine first boots up, and can launch the system tray app without causing the UAC prompt to appear, but it needs some work before it will work reliably. Right now, this is just a proof of concept, and only the Key action from dragonfly has been fully implemented. To install and test, do the following:
 
 * Make sure you have the Microsoft .NET framework 4.5 or later installed.
-* Download the application files here. (Alternately, you can build the project yourself using Visual Studio 2017 Community Edition.)
+* Download the binary zip file under [releases](https://github.com/chilimangoes/CasterUIAutomation_POC/releases). (Or, alternately, you can build the project yourself using Visual Studio 2017 Community Edition.)
 * Extract the application files and double-click `CasterUIAutomation.SystemTray.exe`.
 * If the UAC prompt appears, click Yes.
 
